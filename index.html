@@ -5,21 +5,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- TODO (tmavý režim): po přidání tmavého schématu změňte content na "light dark" -->
   <meta name="color-scheme" content="light">
-  <title>Mariana Tumova – osobní stránka</title>
+  <title>TODO: Jméno Příjmení – osobní stránka</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <a class="skip-link" href="#obsah">Přejít na obsah</a>
+  <a class="skip-link" href="#obsah">Contents</a>
 
   <header class="site-header">
-    <h1>Mariana Tumova</h1>
-    <p>Starving artist.</p>
+    <h1>Antonín Franěk</h1>
+    <p>Not a huge fan of IT, hand me a screwdiver instead.</p>
     <nav aria-label="Hlavní navigace">
       <ul>
-        <li><a href="#o-mne">O mně</a></li>
-        <li><a href="#projekty">Projekty</a></li>
-        <li><a href="#dovednosti">Dovednosti</a></li>
-        <li><a href="#kontakt">Kontakt</a></li>
+        <li><a href="#o-mne">A little bit about myself</a></li>
+        <li><a href="#projekty">My projects</a></li>
+        <li><a href="#dovednosti">Skills</a></li>
+        <li><a href="#kontakt">Contactt</a></li>
       </ul>
     </nav>
   </header>
@@ -27,77 +27,86 @@
   <main id="obsah">
 
     <section id="o-mne" class="card" aria-labelledby="o-mne-nadpis">
-      <h2 id="o-mne-nadpis">O mně</h2>
-        <figure><img src="img/legoFrog.webp" alt="">
-          <figcaption>me.</figcaption>
-        </figure>
-      <p>i am a depressed artist, a depressed being with anger issues who is alwayes tired...and hungry. Please like and subscribe so i can buy another pomegranade.</p>
+      <h2 id="o-mne-nadpis">A little bit about myself</h2>
+      <!-- TODO: vložte fotku nebo obrázek do složky img/, odkomentujte řádek níže
+           a vyplňte výstižný alt (u čistě dekorativního obrázku alt prázdný):
+      -->
+      <p>I study the field of IT at SPŠE Ječná, however I am more interested in the field of mechanical engineering.</p>
     </section>
 
     <section id="projekty" aria-labelledby="projekty-nadpis">
-    <h2 id="projekty-nadpis">Projekty</h2>
+      <h2 id="projekty-nadpis">My projects</h2>
+      <!-- TODO: alespoň tři položky, každá s obrázkem. Zkopírujte celý prvek article a upravte ho. -->
+      <article class="card">
+        <h3>Smart planter</h3>
+        <figure>
+          <img src="res/dratek.png" alt="Screenshot of used parts">
+          <figcaption>List of components bought for assembly</figcaption>
+        </figure>
+        <p>3D printed smart planter. Status: in the stage of development</p>
+      </article>
+      <article class="card">
+        <h3>City building game</h3>
+        <figure>
+          <img src="res/SomeCityBuildingScreenShot.png" alt="Screenshot of City Building Game">
+          <figcaption>Screenshot of City building gameplay</figcaption>
+        </figure>
+        <p>A simple console-based game made in Java. Inspired by popular videogame Cities Skylines.</p>
 
-    <article class="card">
-        <h3>Pokemon scanner</h3>
-        <img src="img/pokemon-scanner.webp"
-             alt="Prototyp skeneru Pokémon karet">
-        <p>Work in progress: a small scanner to identify Pokémon cards.</p>
-    </article>
-
-    <article class="card">
-        <h3>The Greatest Tiny Music Player</h3>
-        <img src="img/music-player.webp"
-             alt="Rozhraní mého Java hudebního přehrávače">
-        <p>A partially working Java music player.</p>
-    </article>
-
-    <article class="card">
-        <h3>3D printed trash can</h3>
-        <img src="img/fish-trash-can.webp"
-             alt="3D tištěný odpadkový koš ve tvaru ryby">
-        <p>A fully functional 3D printed trash can shaped like a fish, with a jaw lid.</p>
-    </article>
+      </article>
+      <article class="card">
+        <h3>DND Tracker</h3>
+        <figure>
+          <img src="res/dndTracker.png" alt="Screenshot of DND tracker">
+          <figcaption>A screenshot of an example use of the tracker.</figcaption>
+        </figure>
+        <p>A tracker app designed for DND role playing game. Made in Java swing</p>
+      </article>
     </section>
 
     <section id="dovednosti" aria-labelledby="dovednosti-nadpis">
-      <h2 id="dovednosti-nadpis">Dovednosti</h2>
+      <h2 id="dovednosti-nadpis">My skills</h2>
       <table>
-        <caption>Languages</caption>
+        <caption>My Skills</caption>
         <thead>
           <tr>
-            <th scope="col">language</th>
-            <th scope="col">level</th>
+            <th scope="col">Skill</th>
+            <th scope="col">Level</th>
           </tr>
         </thead>
         <tbody>
           <tr>
-            <th scope="row">English</th>
-            <td>C1</td>
+            <th scope="row">3D printing and modeling</th>
+            <td>Excellent</td>
           </tr>
           <tr>
-            <th scope="row">Dutch</th>
-            <td>A1</td>
+            <th scope="row">Soldering and wiring</th>
+            <td>Excellent</td>
           </tr>
           <tr>
-            <th scope="row">Japanese</th>
-            <td>A2</td>
+            <th scope="row">Programming</th>
+            <td>Satisfactory</td>
+          </tr>
+          <tr>
+            <th scope="row">Web design</th>
+            <td>Judge by yourself</td>
           </tr>
         </tbody>
       </table>
     </section>
 
     <section id="kontakt" class="card" aria-labelledby="kontakt-nadpis">
-      <h2 id="kontakt-nadpis">Kontakt</h2>
+      <h2 id="kontakt-nadpis">Contact</h2>
       <address>
         <!-- TODO: e-mail jako odkaz (mailto:), případně město nebo odkaz na profil -->
-        <p>E-mail: <a href="mailto:tumovamariana@gmail.com">tumovamariana@gmail.com</a></p>
+        <p>E-mail: <a href="antoninfranek199@gmail.com">antoninfranek199@gmail.com</a></p>
       </address>
     </section>
 
   </main>
 
   <footer>
-    <p>©2026 Tumova</p>
+    <p>© 2026 Antonín Franěk</p>
   </footer>
 </body>
 </html>
