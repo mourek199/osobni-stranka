@@ -241,7 +241,45 @@ td {
 }
 
 @media (prefers-contrast: more) {
-  /* TODO */
+  :root {
+    --bg: rgb(255, 255, 255);
+    --surface: rgb(255, 255, 255);
+    --surface-alpha: rgb(255, 255, 255);
+    --text: rgb(0, 0, 0);
+    --link: rgb(0, 0, 180);
+    --border: rgb(0, 0, 0);
+  }
+
+  body {
+    background-image: none;
+  }
+
+  a,
+  nav a {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+    text-decoration-thickness: 2px;
+  }
+
+  .card,
+  .site-header,
+  footer,
+  nav a,
+  th,
+  td {
+    border-width: 2px;
+  }
+}
+
+@media (prefers-color-scheme: dark) and (prefers-contrast: more) {
+  :root {
+    --bg: rgb(0, 0, 0);
+    --surface: rgb(0, 0, 0);
+    --surface-alpha: rgb(0, 0, 0);
+    --text: rgb(255, 255, 255);
+    --link: rgb(153, 214, 255);
+    --border: rgb(255, 255, 255);
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
