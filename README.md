@@ -7,7 +7,7 @@ Jako vyjádření nespokojenosti k zadání tohoto úkolu jsem si stejně jako j
 
 ## Nasazená stránka
 
-* **GitHub Pages:** [https://mourek199.github.io/osobni-stranka/](https://mourek199.github.io/osobni-stranka/) *(odkaz začne fungovat po dokončení nasazení v Kroku 6)*
+* **GitHub Pages:** [https://mourek199.github.io/osobni-stranka/](https://mourek199.github.io/osobni-stranka/)
 
 ## Přehled použitých Media rules
 
