@@ -231,7 +231,12 @@ td {
 
 @media (prefers-color-scheme: dark) {
   :root {
-    /* TODO */
+    --bg: rgb(15, 23, 42);
+    --surface: rgb(30, 41, 59);
+    --surface-alpha: rgba(30, 41, 59, 0.85);
+    --text: rgb(241, 245, 249);
+    --link: rgb(125, 211, 252);
+    --border: rgb(148, 163, 184);
   }
 }
 
