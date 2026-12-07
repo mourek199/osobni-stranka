@@ -298,7 +298,16 @@ td {
 }
 
 @media (prefers-reduced-transparency: reduce) {
-  /* TODO */
+  :root {
+    --surface-alpha: var(--surface);
+  }
+
+  .card,
+  .site-header {
+    background-color: var(--surface);
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
 }
 
 @media (forced-colors: active) {
