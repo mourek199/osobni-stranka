@@ -311,5 +311,22 @@ td {
 }
 
 @media (forced-colors: active) {
-  /* TODO */
+  .card,
+  .site-header,
+  nav a,
+  .skip-link {
+    background-color: Canvas;
+    color: CanvasText;
+    border: 2px solid CanvasText;
+    box-shadow: none;
+  }
+
+  a {
+    color: LinkText;
+  }
+
+  :focus-visible {
+    outline: 3px solid Highlight;
+    outline-offset: 3px;
+  }
 }
